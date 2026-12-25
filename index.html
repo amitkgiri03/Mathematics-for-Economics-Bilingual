@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics for Economic Analysis | Course Page</title>
+<meta name="description" content="Course overview, outcomes, weekly schedule, learning resources and teacher information for Mathematics for Economic Analysis (PG), January to April 2027. Available in English and Hindi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600&family=Noto+Serif+Devanagari:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F7F5F0;
+    --ink: #1F2328;
+    --muted: #5E636B;
+    --rule: #D9D4C7;
+    --accent: #1E4D6B;
+    --row: #EFEDE6;
+    --serif-en: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans-en: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+    --serif-hi: "Noto Serif Devanagari", "Nirmala UI", serif;
+    --sans-hi: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #16181B;
+      --ink: #E9E6DE;
+      --muted: #A6ABB2;
+      --rule: #3A3E45;
+      --accent: #8EC3E0;
+      --row: #1F2226;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #16181B;
+    --ink: #E9E6DE;
+    --muted: #A6ABB2;
+    --rule: #3A3E45;
+    --accent: #8EC3E0;
+    --row: #1F2226;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans-en);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  body[data-lang="hi"] { font-family: var(--sans-hi); line-height: 1.8; }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  header.top {
+    border-bottom: 1px solid var(--rule);
+    padding: 2.5rem 0 1.75rem;
+  }
+  .lang-switch {
+    display: flex;
+    gap: .5rem;
+    margin-bottom: 2rem;
+  }
+  .lang-switch button {
+    font: inherit;
+    font-size: .9rem;
+    background: none;
+    color: var(--muted);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: .35rem .8rem;
+    cursor: pointer;
+  }
+  .lang-switch button[aria-pressed="true"] {
+    color: var(--paper);
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .lang-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  h1, h2, h3 { font-family: var(--serif-en); font-weight: 700; line-height: 1.2; margin: 0; }
+  body[data-lang="hi"] h1, body[data-lang="hi"] h2, body[data-lang="hi"] h3 { font-family: var(--serif-hi); }
+  h1 { font-size: 2.4rem; letter-spacing: -.01em; }
+  .subtitle { font-size: 1.15rem; color: var(--muted); margin: .6rem 0 0; }
+  .meta { margin-top: 1.25rem; font-size: .95rem; color: var(--muted); }
+  .meta dt { font-weight: 600; color: var(--ink); display: inline; }
+  .meta dd { display: inline; margin: 0 1.2rem 0 .3rem; }
+  section { padding: 2.25rem 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: none; }
+  h2 { font-size: 1.65rem; margin-bottom: 1rem; color: var(--accent); }
+  h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; }
+  p { margin: 0 0 1rem; max-width: 70ch; }
+  ol.outcomes { padding-left: 1.3rem; margin: 0; }
+  ol.outcomes li { margin-bottom: .6rem; max-width: 70ch; }
+  table { width: 100%; border-collapse: collapse; font-size: .97rem; }
+  th, td { text-align: left; vertical-align: top; padding: .65rem .6rem; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 600; font-size: .9rem; color: var(--muted); }
+  tr.break td { background: var(--row); font-style: italic; color: var(--muted); }
+  td.wk { white-space: nowrap; width: 4.5rem; font-variant-numeric: tabular-nums; }
+  td.date { white-space: nowrap; width: 8rem; font-variant-numeric: tabular-nums; }
+  .note { font-size: .92rem; color: var(--muted); margin-top: .8rem; }
+  .resources li, .contact li { margin-bottom: .55rem; }
+  ul.plain { padding-left: 1.2rem; margin: 0 0 1rem; }
+  a { color: var(--accent); text-underline-offset: .18em; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  footer { font-size: .9rem; color: var(--muted); padding: 2rem 0 3rem; border-top: 1px solid var(--rule); }
+  [hidden] { display: none !important; }
+  @media (max-width: 600px) {
+    h1 { font-size: 1.9rem; }
+    td.date { width: auto; white-space: normal; }
+    .meta dd { display: block; margin: 0 0 .5rem 0; }
+  }
+  @media print {
+    .lang-switch { display: none; }
+    body { background: #fff; color: #000; }
+    section { break-inside: avoid; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body data-lang="en">
+
+<header class="top">
+  <div class="wrap">
+    <nav class="lang-switch" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-set-lang="hi" aria-pressed="false">हिन्दी</button>
+    </nav>
+
+    <!-- ENGLISH -->
+    <div class="lang" data-lang="en" lang="en">
+      <h1>Mathematics for Economic Analysis</h1>
+      <p class="subtitle">Postgraduate course, January to April 2027</p>
+      <dl class="meta">
+        <dt>Term</dt><dd>8 January 2027 to 30 April 2027</dd>
+        <dt>Level</dt><dd>Postgraduate (PG)</dd>
+        <dt>Teacher</dt><dd>Amit K. Giri</dd>
+      </dl>
+    </div>
+
+    <!-- HINDI -->
+    <div class="lang" data-lang="hi" lang="hi" hidden>
+      <h1>अर्थशास्त्रीय विश्लेषण के लिए गणित</h1>
+      <p class="subtitle">स्नातकोत्तर पाठ्यक्रम, जनवरी से अप्रैल 2027</p>
+      <dl class="meta">
+        <dt>सत्र</dt><dd>8 जनवरी 2027 से 30 अप्रैल 2027</dd>
+        <dt>स्तर</dt><dd>स्नातकोत्तर (PG)</dd>
+        <dt>शिक्षक</dt><dd>अमित के. गिरि</dd>
+      </dl>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===================== ENGLISH ===================== -->
+  <div class="lang" data-lang="en" lang="en">
+
+    <section id="overview-en">
+      <h2>Course overview</h2>
+      <p>This course introduces the mathematical tools that economists use to describe, model and analyse economic behaviour. Students work with functions, limits, derivatives and integrals, then move to optimisation in one and several variables, constrained optimisation, differential and difference equations, and matrix algebra. Each topic is taught with economic applications such as demand and supply, cost and production, utility maximisation, market equilibrium and growth models, so that the mathematics is always connected to the questions economists ask.</p>
+      <p>The course assumes an undergraduate background in calculus and algebra. Lectures develop the theory, tutorials give practice on problem sets, and assignments test both technique and interpretation.</p>
+    </section>
+
+    <section id="outcomes-en">
+      <h2>Course outcomes</h2>
+      <p>On successful completion of this course, students will be able to:</p>
+      <ol class="outcomes">
+        <li>Use sets, functions and graphs to represent economic relationships.</li>
+        <li>Compute limits, derivatives and integrals, and interpret them in economic terms such as marginal cost, elasticity and accumulated surplus.</li>
+        <li>Solve unconstrained and constrained optimisation problems using first- and second-order conditions, Lagrange multipliers and the Kuhn–Tucker conditions.</li>
+        <li>Solve first-order and second-order differential and difference equations and analyse the dynamic paths they describe.</li>
+        <li>Apply matrix algebra, determinants and eigenvalues to solve systems of linear equations and test the stability of economic models.</li>
+        <li>Build and explain a simple economic model mathematically, and state its assumptions and limitations clearly.</li>
+      </ol>
+    </section>
+
+    <section id="schedule-en">
+      <h2>Weekly schedule</h2>
+      <p>The course runs for seventeen weeks from Friday 8 January 2027 to Friday 30 April 2027. Dates refer to the start of each teaching week. The schedule may be adjusted for university holidays and examination dates, and any change will be announced in class.</p>
+      <table>
+        <thead>
+          <tr><th>Week</th><th>Starting</th><th>Topic</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="wk">1</td><td class="date">8 Jan 2027</td><td>Sets, relations and functions</td></tr>
+          <tr><td class="wk">2</td><td class="date">15 Jan 2027</td><td>Real number system; graphs of functions; economic functions (demand, supply, cost, revenue)</td></tr>
+          <tr><td class="wk">3</td><td class="date">22 Jan 2027</td><td>Limits and continuity</td></tr>
+          <tr><td class="wk">4</td><td class="date">29 Jan 2027</td><td>Differentiation I: rules of differentiation, elasticity</td></tr>
+          <tr><td class="wk">5</td><td class="date">5 Feb 2027</td><td>Differentiation II: marginal analysis, implicit and inverse functions</td></tr>
+          <tr><td class="wk">6</td><td class="date">12 Feb 2027</td><td>Single-variable optimisation; concavity and convexity</td></tr>
+          <tr><td class="wk">7</td><td class="date">19 Feb 2027</td><td>Functions of several variables; partial derivatives; total differentials</td></tr>
+          <tr><td class="wk">8</td><td class="date">26 Feb 2027</td><td>Unconstrained optimisation of multivariable functions; Hessian matrix</td></tr>
+          <tr><td class="wk">9</td><td class="date">5 Mar 2027</td><td>Constrained optimisation: Lagrange multipliers</td></tr>
+          <tr><td class="wk">10</td><td class="date">12 Mar 2027</td><td>Inequality constraints; Kuhn–Tucker conditions</td></tr>
+          <tr><td class="wk">11</td><td class="date">19 Mar 2027</td><td>Integration: indefinite and definite integrals; applications to surplus and accumulation</td></tr>
+          <tr><td class="wk">12</td><td class="date">26 Mar 2027</td><td>First-order differential equations; separable and linear forms</td></tr>
+          <tr><td class="wk">13</td><td class="date">2 Apr 2027</td><td>Second-order differential equations; first-order difference equations</td></tr>
+          <tr><td class="wk">14</td><td class="date">9 Apr 2027</td><td>Matrices, determinants and systems of linear equations</td></tr>
+          <tr><td class="wk">15</td><td class="date">16 Apr 2027</td><td>Eigenvalues, quadratic forms and convexity</td></tr>
+          <tr><td class="wk">16</td><td class="date">23 Apr 2027</td><td>Applications to economic models; revision and problem-solving clinic</td></tr>
+          <tr><td class="wk">17</td><td class="date">30 Apr 2027</td><td>Course review and end-term assessment</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Assessment: mid-term test in Week 9 and end-term examination in Week 17. Assignment deadlines are announced in class and posted on this page. Weekly tutorial problem sets are released each Friday.</p>
+    </section>
+
+    <section id="resources-en">
+      <h2>Learning resources</h2>
+      <h3>Core texts</h3>
+      <ul class="plain resources">
+        <li>Chiang, A. C. and Wainwright, K. <em>Fundamental Methods of Mathematical Economics</em>, 4th edition. McGraw-Hill.</li>
+        <li>Sydsæter, K., Hammond, P., Seierstad, A. and Strøm, A. <em>Further Mathematics for Economic Analysis</em>, 2nd edition. Pearson.</li>
+      </ul>
+      <h3>Supplementary reading</h3>
+      <ul class="plain resources">
+        <li>Sydsæter, K. and Hammond, P. <em>Essential Mathematics for Economic Analysis</em>. Pearson.</li>
+        <li>Simon, C. P. and Blume, L. <em>Mathematics for Economists</em>. W. W. Norton.</li>
+      </ul>
+      <h3>Practice and online material</h3>
+      <ul class="plain resources">
+        <li>Weekly tutorial problem sets and solution keys, shared through the course page.</li>
+        <li>Lecture slides and worked examples, uploaded after each class.</li>
+        <li>Previous years' question papers for self-testing.</li>
+      </ul>
+    </section>
+
+    <section id="teacher-en">
+      <h2>Teacher information</h2>
+      <ul class="plain contact">
+        <li><strong>Name:</strong> Amit K. Giri</li>
+        <li><strong>Email:</strong> <a href="mailto:amitk03.giri@gmail.com">amitk03.giri@gmail.com</a></li>
+      </ul>
+      <p>Students are welcome to contact me by email with questions about the course. Please mention the course name in the subject line.</p>
+    </section>
+
+  </div>
+
+  <!-- ===================== HINDI ===================== -->
+  <div class="lang" data-lang="hi" lang="hi" hidden>
+
+    <section id="overview-hi">
+      <h2>पाठ्यक्रम का परिचय</h2>
+      <p>यह पाठ्यक्रम उन गणितीय उपकरणों से परिचित कराता है जिनकी सहायता से अर्थशास्त्री आर्थिक व्यवहार का वर्णन, प्रतिरूपण और विश्लेषण करते हैं। विद्यार्थी फलन, सीमा, अवकलज और समाकल पर काम करते हैं, और फिर एक तथा अनेक चरों वाले इष्टतमीकरण, प्रतिबंधित इष्टतमीकरण, अवकल और अंतर समीकरण तथा आव्यूह बीजगणित की ओर बढ़ते हैं। हर विषय मांग और आपूर्ति, लागत और उत्पादन, उपयोगिता अधिकतमीकरण, बाज़ार संतुलन और वृद्धि प्रतिरूपों जैसे आर्थिक उदाहरणों के साथ पढ़ाया जाता है, ताकि गणित हमेशा उन प्रश्नों से जुड़ा रहे जो अर्थशास्त्री पूछते हैं।</p>
+      <p>पाठ्यक्रम में स्नातक स्तर के कलन और बीजगणित की पृष्ठभूमि मानी गई है। कक्षा में सिद्धांत विकसित किए जाते हैं, ट्यूटोरियल में अभ्यास प्रश्न हल होते हैं, और असाइनमेंट तकनीक के साथ-साथ परिणामों की व्याख्या की भी परीक्षा लेते हैं।</p>
+    </section>
+
+    <section id="outcomes-hi">
+      <h2>पाठ्यक्रम के परिणाम</h2>
+      <p>इस पाठ्यक्रम को सफलतापूर्वक पूरा करने पर विद्यार्थी:</p>
+      <ol class="outcomes">
+        <li>आर्थिक संबंधों को निरूपित करने के लिए समुच्चय, फलन और आलेख का उपयोग कर सकेंगे।</li>
+        <li>सीमा, अवकलज और समाकल की गणना कर सकेंगे, और उनकी व्याख्या सीमांत लागत, लोच और संचित अधिशेष जैसे आर्थिक संदर्भों में कर सकेंगे।</li>
+        <li>प्रथम और द्वितीय कोटि के प्रतिबंधों, लग्रांज गुणकों और कुन-टकर प्रतिबंधों की सहायता से प्रतिबंधित तथा अप्रतिबंधित इष्टतमीकरण समस्याएँ हल कर सकेंगे।</li>
+        <li>प्रथम और द्वितीय कोटि के अवकल और अंतर समीकरण हल कर सकेंगे और उनसे बनने वाले गतिक पथों का विश्लेषण कर सकेंगे।</li>
+        <li>रैखिक समीकरण निकायों को हल करने और आर्थिक प्रतिरूपों की स्थिरता जाँचने के लिए आव्यूह बीजगणित, सारणिक और आइगेनमान लागू कर सकेंगे।</li>
+        <li>एक सरल आर्थिक प्रतिरूप गणितीय रूप से बना और समझा सकेंगे, तथा उसकी मान्यताएँ और सीमाएँ स्पष्ट रूप से बता सकेंगे।</li>
+      </ol>
+    </section>
+
+    <section id="schedule-hi">
+      <h2>साप्ताहिक कार्यक्रम</h2>
+      <p>यह पाठ्यक्रम शुक्रवार 8 जनवरी 2027 से शुक्रवार 30 अप्रैल 2027 तक सत्रह सप्ताहों में चलेगा। तिथियाँ प्रत्येक शिक्षण सप्ताह के आरंभ की हैं। विश्वविद्यालय के अवकाश और परीक्षा तिथियों के अनुसार कार्यक्रम में बदलाव हो सकता है, जिसकी सूचना कक्षा में दी जाएगी।</p>
+      <table>
+        <thead>
+          <tr><th>सप्ताह</th><th>आरंभ</th><th>विषय</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="wk">1</td><td class="date">8 जन॰ 2027</td><td>समुच्चय, संबंध और फलन</td></tr>
+          <tr><td class="wk">2</td><td class="date">15 जन॰ 2027</td><td>वास्तविक संख्या पद्धति; फलनों के आलेख; आर्थिक फलन (मांग, आपूर्ति, लागत, राजस्व)</td></tr>
+          <tr><td class="wk">3</td><td class="date">22 जन॰ 2027</td><td>सीमा और सांतत्य</td></tr>
+          <tr><td class="wk">4</td><td class="date">29 जन॰ 2027</td><td>अवकलन I: अवकलन के नियम, लोच</td></tr>
+          <tr><td class="wk">5</td><td class="date">5 फर॰ 2027</td><td>अवकलन II: सीमांत विश्लेषण, अंतर्निहित और व्युत्क्रम फलन</td></tr>
+          <tr><td class="wk">6</td><td class="date">12 फर॰ 2027</td><td>एक चर का इष्टतमीकरण; अवतलता और उत्तलता</td></tr>
+          <tr><td class="wk">7</td><td class="date">19 फर॰ 2027</td><td>अनेक चरों के फलन; आंशिक अवकलज; कुल अवकल</td></tr>
+          <tr><td class="wk">8</td><td class="date">26 फर॰ 2027</td><td>अनेक चरों वाले फलनों का अप्रतिबंधित इष्टतमीकरण; हेसियन आव्यूह</td></tr>
+          <tr><td class="wk">9</td><td class="date">5 मार्च 2027</td><td>प्रतिबंधित इष्टतमीकरण: लग्रांज गुणक</td></tr>
+          <tr><td class="wk">10</td><td class="date">12 मार्च 2027</td><td>असमिका प्रतिबंध; कुन-टकर प्रतिबंध</td></tr>
+          <tr><td class="wk">11</td><td class="date">19 मार्च 2027</td><td>समाकलन: अनिश्चित और निश्चित समाकल; अधिशेष और संचय में अनुप्रयोग</td></tr>
+          <tr><td class="wk">12</td><td class="date">26 मार्च 2027</td><td>प्रथम कोटि के अवकल समीकरण; पृथक्करणीय और रैखिक रूप</td></tr>
+          <tr><td class="wk">13</td><td class="date">2 अप्रैल 2027</td><td>द्वितीय कोटि के अवकल समीकरण; प्रथम कोटि के अंतर समीकरण</td></tr>
+          <tr><td class="wk">14</td><td class="date">9 अप्रैल 2027</td><td>आव्यूह, सारणिक और रैखिक समीकरण निकाय</td></tr>
+          <tr><td class="wk">15</td><td class="date">16 अप्रैल 2027</td><td>आइगेनमान, द्विघात रूप और उत्तलता</td></tr>
+          <tr><td class="wk">16</td><td class="date">23 अप्रैल 2027</td><td>आर्थिक प्रतिरूपों में अनुप्रयोग; पुनरावृत्ति और प्रश्न-समाधान सत्र</td></tr>
+          <tr><td class="wk">17</td><td class="date">30 अप्रैल 2027</td><td>पाठ्यक्रम की समीक्षा और सत्रांत मूल्यांकन</td></tr>
+        </tbody>
+      </table>
+      <p class="note">मूल्यांकन: सप्ताह 9 में मध्यावधि परीक्षा और सप्ताह 17 में सत्रांत परीक्षा। असाइनमेंट की अंतिम तिथियाँ कक्षा में बताई जाएँगी और इस पृष्ठ पर भी डाली जाएँगी। साप्ताहिक ट्यूटोरियल अभ्यास सेट हर शुक्रवार को जारी होंगे।</p>
+    </section>
+
+    <section id="resources-hi">
+      <h2>अध्ययन संसाधन</h2>
+      <h3>मुख्य पुस्तकें</h3>
+      <ul class="plain resources">
+        <li>Chiang, A. C. और Wainwright, K. <em>Fundamental Methods of Mathematical Economics</em>, चौथा संस्करण। McGraw-Hill।</li>
+        <li>Sydsæter, K., Hammond, P., Seierstad, A. और Strøm, A. <em>Further Mathematics for Economic Analysis</em>, दूसरा संस्करण। Pearson।</li>
+      </ul>
+      <h3>सहायक पुस्तकें</h3>
+      <ul class="plain resources">
+        <li>Sydsæter, K. और Hammond, P. <em>Essential Mathematics for Economic Analysis</em>। Pearson।</li>
+        <li>Simon, C. P. और Blume, L. <em>Mathematics for Economists</em>। W. W. Norton।</li>
+      </ul>
+      <h3>अभ्यास और ऑनलाइन सामग्री</h3>
+      <ul class="plain resources">
+        <li>साप्ताहिक ट्यूटोरियल अभ्यास सेट और हल, इस पाठ्यक्रम पृष्ठ के माध्यम से उपलब्ध।</li>
+        <li>हर कक्षा के बाद अपलोड की गई व्याख्यान स्लाइड और हल किए गए उदाहरण।</li>
+        <li>स्वयं-अभ्यास के लिए पिछले वर्षों के प्रश्न-पत्र।</li>
+      </ul>
+    </section>
+
+    <section id="teacher-hi">
+      <h2>शिक्षक की जानकारी</h2>
+      <ul class="plain contact">
+        <li><strong>नाम:</strong> अमित के. गिरि</li>
+        <li><strong>ईमेल:</strong> <a href="mailto:amitk03.giri@gmail.com">amitk03.giri@gmail.com</a></li>
+      </ul>
+      <p>पाठ्यक्रम से संबंधित प्रश्नों के लिए विद्यार्थी ईमेल द्वारा संपर्क कर सकते हैं। कृपया विषय पंक्ति में पाठ्यक्रम का नाम लिखें।</p>
+    </section>
+
+  </div>
+
+</main>
+
+<div class="wrap">
+  <footer>
+    <p class="en-only" data-lang="en" lang="en">Mathematics for Economic Analysis · Amit K. Giri · January to April 2027</p>
+    <p data-lang="hi" lang="hi" hidden>अर्थशास्त्रीय विश्लेषण के लिए गणित · अमित के. गिरि · जनवरी से अप्रैल 2027</p>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('[data-set-lang]');
+    var panes = document.querySelectorAll('.lang');
+    var footers = document.querySelectorAll('footer [data-lang]');
+
+    function setLang(code) {
+      document.body.setAttribute('data-lang', code);
+      document.documentElement.setAttribute('lang', code === 'hi' ? 'hi' : 'en');
+      panes.forEach(function (el) { el.hidden = el.getAttribute('data-lang') !== code; });
+      footers.forEach(function (el) { el.hidden = el.getAttribute('data-lang') !== code; });
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === code));
+      });
+      document.title = code === 'hi'
+        ? 'अर्थशास्त्रीय विश्लेषण के लिए गणित | पाठ्यक्रम पृष्ठ'
+        : 'Mathematics for Economic Analysis | Course Page';
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        setLang(b.getAttribute('data-set-lang'));
+      });
+    });
+  })();
+</script>
+</body>
+</html>
